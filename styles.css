@@ -1,0 +1,350 @@
+
+
+/* --- CSS variables for easy theming --- */
+:root{
+    --main-max: 1200px;
+    --apprentice-max: 900px;
+    --editor-bg: #F3F6FB;
+    --editor-header: #F5F5F5;
+    --next-bg: #80B7FF;
+    --accordion-bg: #F0F7FF;
+    --grid-alt: #F1F6FC;
+}
+
+/* Reset / base */
+*{ box-sizing:border-box; }
+body{
+    font-family: "Poppins", sans-serif;
+    margin:0;
+    color:#222;
+    -webkit-font-smoothing:antialiased;
+    background: #ffffff;
+}
+
+/* Top / bottom contact line */
+.topline{ background:#fff; }
+.topline-text{ font-size:13px; color:#34445a; }
+
+/* Main container */
+.main-wrap{
+    max-width: var(--main-max);
+    padding-left: 40px;
+    padding-right: 40px;
+    margin: 0 auto;
+}
+
+/* Apprentice content area */
+.apprentice-body{
+    max-width: var(--apprentice-max);
+    padding-left: 40px;
+    padding-right: 40px;
+    margin: 0 auto;
+}
+
+/* Tag above title */
+.apprentice-tag{
+    color:#FF7A00;
+    font-weight:700;
+    margin-bottom:6px;
+    font-size:13px;
+}
+
+/* Title */
+.title{
+    font-family: "Varela Round", sans-serif;
+    font-size:36px;
+    line-height:40px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+.storm{ color:#2b66a6; }
+
+/* Paragraph */
+.para{
+    font-family:"Poppins",sans-serif;
+    font-weight:400;
+    font-size:18px;
+    line-height:30px;
+    margin:0;
+}
+
+/* Story blocks */
+.story-block{
+    display:flex;
+    gap:12px;
+    align-items:flex-start;
+    margin-bottom:24px;
+}
+.story-number{
+    font-weight:700;
+    width:28px;
+    font-size:18px;
+    color:#333;
+    margin-right:8px;
+}
+.story-text{ flex:1; }
+.story-image{
+    width:180px;
+    text-align:center;
+}
+.story-img{
+    width:100%;
+    height:auto;
+    display:block;
+    border-radius:4px;
+}
+.img-caption{
+    color:#6b7785;
+    margin-top:6px;
+    font-size:13px;
+}
+
+/* Right text editor / question box */
+.text-editor{
+    background: #fff;
+    border-radius:6px;
+    padding:12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    border:1px solid #eef2f8;
+    max-width:360px;
+}
+.editor-header{
+    background: var(--editor-header);
+    padding:10px;
+    border-radius:4px;
+}
+.question-box{
+    background: var(--editor-bg);
+    padding:12px;
+    border-radius:4px;
+    max-width:360px;
+}
+.question-title{ font-weight:700; }
+.editor-input{
+    margin-top:8px;
+    min-height:140px;
+    resize:vertical;
+    font-size:16px;
+}
+
+/* NEXT button */
+.btn-next{
+    background: var(--next-bg);
+    color:#fff;
+    border:none;
+    padding:8px 16px;
+    border-radius:5px;
+    min-width:88px;
+    min-height:44px;
+}
+
+/* help icon */
+.icon-small{ width:54px; height:auto; }
+
+/* Page 2 styles (base) */
+.big-title{
+    font-family: "Varela Round", sans-serif;
+    font-weight:700;
+    font-size:36px;
+    line-height:40px;
+}
+.instr-list{
+    font-family:"Poppins",sans-serif;
+    font-size:16px;
+    line-height:22px;
+    margin-left:18px;
+}
+
+/* Word list table */
+.word-list .table td{
+    font-family:"Poppins",sans-serif;
+    font-size:18px;
+    line-height:30px;
+    padding:10px;
+}
+
+/* Timed reading left header */
+.left-header{
+    font-weight:700;
+    background: var(--accordion-bg);
+}
+
+/* Responsive adjustments */
+@media (max-width:991.98px){
+    .main-wrap{ padding-left:24px; padding-right:24px; }
+    .apprentice-body{ padding-left:16px; padding-right:16px; max-width:100%; }
+    .story-image{ width:140px; }
+}
+@media (max-width:767.98px){
+    .main-wrap{ padding-left:16px; padding-right:16px; }
+    .apprentice-body{ padding-left:8px; padding-right:8px; }
+    .story-block{ flex-direction:column; }
+    .story-image{ width:100%; margin-top:8px; text-align:left; }
+    .help-block{ display:none; }
+}
+
+/* small visual tweaks */
+.table { table-layout:fixed; word-wrap:break-word; }
+td, th { vertical-align:middle; }
+
+
+
+.page2-wrap .main-wrap{
+    /* main content max width per spec: 960px with 85px left/right padding */
+    max-width: 1200px !important;
+    padding-left: 85px !important;
+    padding-right: 85px !important;
+}
+
+/* BUILD FLUENCY tag */
+.fluency-tag{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:6px;
+}
+.fluency-square{
+    width:14px;
+    height:14px;
+    background:#FF7A00;
+    display:inline-block;
+    border-radius:2px;
+}
+.fluency-text{
+    font-family: "Poppins", sans-serif;
+    font-weight:700;
+    font-size:13px;
+    color:#2b66a6;
+}
+
+/* Big page title (Page 2 spec) */
+.big-title{
+    font-family: "Varela Round", sans-serif;
+    font-weight:700;
+    font-size:36px;
+    line-height:40px;
+    margin:0 0 8px 0;
+    color:#1d2d50;
+}
+
+/* Instruction list (Page 2 spec) */
+.page2-wrap .instr-list{
+    font-family: "Poppins", sans-serif;
+    font-weight:400;
+    font-size:16px;
+    line-height:22px;
+    margin-left:18px;
+    margin-bottom:18px;
+    color:#222;
+}
+
+/* Word list accordion header (visual only) */
+.wordlist-header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-top:12px;
+    margin-bottom:8px;
+}
+.wordlist-header .accordion-title,
+.wordlist-header .accordion-title a{
+    font-family: "Varela Round", sans-serif;
+    font-weight:700;
+    font-size:24px;
+    line-height:30px;
+    color:#2b66a6;
+    text-decoration:none;
+}
+.wordlist-header .chev-up{
+    font-size:18px;
+    color:#2b66a6;
+    line-height:1;
+}
+
+/* Word grid table styling (thin, light borders) */
+/* Use page2-grid class to isolate styling */
+.page2-grid{
+    width:100%;
+    border-collapse:collapse;
+    table-layout:fixed;
+    font-family:"Poppins",sans-serif;
+    font-size:18px;
+}
+.page2-grid td{
+    border:1px solid #d7dce4;   /* thin light border */
+    padding:12px 10px;
+    text-align:left;
+    vertical-align:middle;
+    background: transparent;
+}
+
+/* Ensure grid cells break/wrap properly */
+.page2-grid td{
+    word-break:break-word;
+}
+
+/* Timed reading table */
+.timed-table{
+    width:100%;
+    border-collapse:collapse;
+    font-family:"Poppins",sans-serif;
+    font-size:16px;
+}
+.timed-table th,
+.timed-table td{
+    border:1px solid #d7dce4;
+    padding:10px;
+    vertical-align:middle;
+}
+.timed-table th{
+    /* table header per spec (VAG Rounded fallback to Varela Round) */
+    font-family: "VAG Rounded", "Varela Round", sans-serif;
+    font-weight:500;
+    font-size:18px;
+    line-height:30px;
+    background:#f4f7fb;
+}
+
+/* below-table left column header (bold blue label) */
+.left-header{
+    font-family: "Poppins", sans-serif;
+    font-weight:700;
+    font-size:18px;
+    line-height:30px;
+    color:#2b66a6;
+    background: #F0F7FF;
+}
+
+/* Accessibility: ensure touch targets are large enough */
+.page2-wrap .chev-up,
+.page2-wrap .fluency-text{
+    min-height: 22px;
+}
+
+/* Responsive: ensure layout doesn't produce horizontal scroll */
+@media (max-width: 1199.98px){
+    .page2-wrap .main-wrap{
+        max-width: 1600px;
+    }
+}
+@media (max-width: 991.98px){
+    .page2-wrap .main-wrap{
+        padding-left: 48px !important;
+        padding-right: 48px !important;
+    }
+    .page2-grid td{ padding:10px; font-size:16px; }
+    .timed-table th, .timed-table td { padding:8px; font-size:15px; }
+}
+@media (max-width: 767.98px){
+    /* mobile: columns stack, no horizontal scrolling */
+    .page2-wrap .main-wrap{
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+    }
+    .big-title{ font-size:28px; line-height:34px; }
+    .wordlist-header .accordion-title{ font-size:20px; }
+    .page2-grid td{ font-size:15px; padding:8px; }
+    .timed-table th, .timed-table td { font-size:14px; padding:8px; }
+    .page2-grid { display:block; overflow-x:auto; white-space:nowrap; }
+}
+
